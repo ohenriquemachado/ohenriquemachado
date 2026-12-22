@@ -1,5 +1,3 @@
-![Header](./github-header-image1.png) 
-- 🚀 Em transição para Ciência de Dados
 - 📊 Python | SQL | Lookerstudio | Power BI
 - 🎤 Engenheiro de Áudio e Podcaster
 - 📫 Contato: hredsm@gmail.com
